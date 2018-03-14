@@ -4,6 +4,11 @@ Potential Makefile. Tried to compile with clang and `-Weverything`, just for fun
 all:
 	clang++ -std=c++11 -fcolor-diagnostics CreatePoolFile/CreatePoolFile.cpp -o cpf
 	./cpf TEX_STRING rstex.cpp.pre rstex.h.pre
+	clang++ -std=c++11 -fcolor-diagnostics -Wno-switch -g rstex.cpp
+
+all:
+	clang++ -std=c++11 -fcolor-diagnostics CreatePoolFile/CreatePoolFile.cpp -o cpf
+	./cpf TEX_STRING rstex.cpp.pre rstex.h.pre
 	clang++ -std=c++11 -fcolor-diagnostics -Wno-logical-op-parentheses -Wno-dangling-else -Wno-switch -g rstex.cpp
 	clang++ -std=c++11 -fcolor-diagnostics \
 		-Weverything \
